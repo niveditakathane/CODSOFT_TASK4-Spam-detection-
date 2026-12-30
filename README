@@ -1,0 +1,162 @@
+# SMS Spam Classification Using Machine Learning
+
+## Project Overview
+This project uses Machine Learning and Natural Language Processing (NLP) to classify SMS messages as Spam or Legitimate (Ham).
+
+The model analyzes the text of messages and predicts whether a message is spam or a normal message.
+
+## Objective
+To build an AI model that can automatically detect spam SMS messages using text processing techniques and machine learning classifiers.
+
+## Technologies Used
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+- TF-IDF Vectorization
+- Naive Bayes
+- Logistic Regression
+- Support Vector Machine (SVM)
+- Joblib
+
+## Dataset
+The project uses the SMS Spam Collection dataset.
+
+Dataset file: `spam(2).csv`
+
+Dataset columns:
+- `v1` – Message category (ham or spam)
+- `v2` – SMS message text
+
+Total records: 5,572
+
+Labels:
+- Ham: Legitimate messages
+- Spam: Unwanted or suspicious messages
+
+## Project Workflow
+
+1. Load the SMS dataset using Pandas.
+2. Perform data preprocessing and remove missing values.
+3. Separate SMS text and category labels.
+4. Split the dataset into training and testing data.
+5. Convert text into numerical features using TF-IDF.
+6. Train different Machine Learning classification algorithms.
+7. Evaluate model performance using accuracy, precision, recall, and F1-score.
+8. Compare models and select the best-performing classifier.
+9. Visualize results using graphs and a confusion matrix.
+10. Save the trained model using Joblib.
+11. Predict whether user-entered SMS messages are spam or legitimate.
+
+## Machine Learning Algorithms
+
+### 1. Naive Bayes
+A probabilistic classification algorithm commonly used for text classification.
+
+### 2. Logistic Regression
+A classification algorithm that estimates the probability of a message belonging to a particular class.
+
+### 3. Support Vector Machine (SVM)
+A classification algorithm that finds a decision boundary to separate spam and legitimate messages.
+
+## Feature Extraction
+
+### TF-IDF (Term Frequency-Inverse Document Frequency)
+
+TF-IDF converts text messages into numerical features that can be used by machine learning algorithms.
+
+It gives importance to words based on their frequency in a message and how common they are across the dataset.
+
+## Model Evaluation
+
+The models are evaluated using:
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- Confusion Matrix
+
+### Model Comparison
+
+| Algorithm | Accuracy |
+|---|---:|
+| Naive Bayes | 96.23% |
+| Logistic Regression | 96.05% |
+| Linear SVM | 98.65% |
+
+Best-performing model: TF-IDF + Linear SVM
+
+Test accuracy: 98.65%
+
+*Note: Accuracy is based on a single 80/20 train-test split and may vary on new messages.*
+
+## Project Structure
+
+```text
+SMS_Spam_Classification/
+│
+├── main.py
+├── spam(2).csv
+├── class_distribution.png
+├── model_comparison.png
+├── confusion_matrix.png
+├── sms_spam_model.pkl
+└── README.md
+```
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install pandas scikit-learn matplotlib joblib
+```
+
+## How to Run
+
+1. Download or clone this project.
+2. Keep `main.py` and `spam(2).csv` in the same folder.
+3. Open the project folder in VS Code.
+4. Install the required Python libraries.
+5. Run the following command:
+
+```bash
+python main.py
+```
+
+6. The model will train and display its evaluation results.
+7. Enter an SMS message to check whether it is spam or legitimate.
+8. Type `exit` to stop the program.
+
+## Output
+
+The project generates:
+- Dataset class distribution graph
+- Machine learning model comparison graph
+- Confusion matrix
+- Classification report
+- Saved trained model
+- SMS spam prediction results
+
+## Applications
+- Spam message detection
+- SMS filtering systems
+- Fraudulent message identification
+- Text classification applications
+- Basic mobile message security
+
+## Conclusion
+
+This project demonstrates how Natural Language Processing and Machine Learning can be used to classify SMS messages automatically.
+
+TF-IDF extracts useful text features, while machine learning classifiers learn patterns that distinguish spam from legitimate messages.
+
+Among the tested algorithms, Linear SVM achieved the highest accuracy on the selected test dataset.
+
+The project provides a simple foundation for building intelligent spam detection systems.
+
+## Author
+Machine Learning Project
+
+## License
+This project is intended for educational and learning purposes.
